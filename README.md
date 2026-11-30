@@ -63,3 +63,7 @@ The public tool and model records contain scoring fields needed for the reported
 ## Cite this software
 
 Use the repository's **Cite this repository** menu or [CITATION.cff](CITATION.cff). For reproducible comparisons, record the release tag and commit SHA with your results.
+
+## Permissions
+
+The authors have made this artifact publicly accessible for inspection and verification. They reserve all rights in their original code and materials. Please contact the authors before reusing, modifying or redistributing those materials beyond rights provided by applicable law or GitHub's terms. Third-party software and upstream datasets remain subject to their own terms.
