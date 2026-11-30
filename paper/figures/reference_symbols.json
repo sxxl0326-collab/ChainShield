@@ -1,0 +1,112 @@
+{
+  "wallet": [
+    102,
+    84,
+    "<g stroke=\"#293e58\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"9,23 63,3 73,22 88,17 92,40\" fill=\"#40a39b\"/><rect x=\"5\" y=\"21\" width=\"90\" height=\"57\" rx=\"9\" fill=\"#e7b34f\"/><rect x=\"73\" y=\"40\" width=\"26\" height=\"19\" rx=\"5\" fill=\"#d9ebf4\"/><circle cx=\"82\" cy=\"49\" r=\"3\" fill=\"#293e58\"/></g>"
+  ],
+  "walletBlue": [
+    102,
+    84,
+    "<g stroke=\"#293e58\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"9,23 63,3 73,22 88,17 92,40\" fill=\"#40a39b\"/><rect x=\"5\" y=\"21\" width=\"90\" height=\"57\" rx=\"9\" fill=\"#b8cce6\"/><rect x=\"73\" y=\"40\" width=\"26\" height=\"19\" rx=\"5\" fill=\"#d9ebf4\"/><circle cx=\"82\" cy=\"49\" r=\"3\" fill=\"#293e58\"/></g>"
+  ],
+  "navyWallet": [
+    102,
+    84,
+    "<g stroke=\"#293e58\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"9,23 63,3 73,22 88,17 92,40\" fill=\"#40a39b\"/><rect x=\"5\" y=\"21\" width=\"90\" height=\"57\" rx=\"9\" fill=\"#324d69\"/><rect x=\"73\" y=\"40\" width=\"26\" height=\"19\" rx=\"5\" fill=\"#d9ebf4\"/><circle cx=\"82\" cy=\"49\" r=\"3\" fill=\"#293e58\"/></g>"
+  ],
+  "usdcWallet": [
+    102,
+    84,
+    "<g stroke=\"#293e58\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"9,23 63,3 73,22 88,17 92,40\" fill=\"#40a39b\"/><rect x=\"5\" y=\"21\" width=\"90\" height=\"57\" rx=\"9\" fill=\"#4b98bd\"/><rect x=\"73\" y=\"40\" width=\"26\" height=\"19\" rx=\"5\" fill=\"#d9ebf4\"/><circle cx=\"82\" cy=\"49\" r=\"3\" fill=\"#293e58\"/></g>"
+  ],
+  "signer": [
+    102,
+    84,
+    "<g stroke=\"#293e58\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"9,23 63,3 73,22 88,17 92,40\" fill=\"#e7b34f\"/><rect x=\"5\" y=\"21\" width=\"90\" height=\"57\" rx=\"9\" fill=\"#40a39b\"/><rect x=\"73\" y=\"40\" width=\"26\" height=\"19\" rx=\"5\" fill=\"#d9ebf4\"/><circle cx=\"82\" cy=\"49\" r=\"3\" fill=\"#293e58\"/><circle cx=\"28\" cy=\"52\" r=\"7\" fill=\"#e7b34f\"/><path d=\"M35 52 H56 l4 -4 m-10 4 v5\" fill=\"none\"/></g>"
+  ],
+  "person": [
+    94,
+    94,
+    "<g stroke=\"#293e58\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"45\" cy=\"22\" r=\"16\" fill=\"#f2d5b0\"/><path d=\"M8 88 Q8 52 41 52 H50 Q83 53 83 88 Z\" fill=\"#82bbb4\"/></g>"
+  ],
+  "userShield": [
+    94,
+    94,
+    "<g stroke=\"#293e58\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"45\" cy=\"22\" r=\"16\" fill=\"#f2d5b0\"/><path d=\"M8 88 Q8 52 41 52 H50 Q83 53 83 88 Z\" fill=\"#82bbb4\"/><path d=\"M65 57 l12 -5 13 5 v11 q-2 12 -13 17 q-10 -4 -12 -17 Z\" fill=\"#409b91\"/><path d=\"M72 66 l4 4 7 -9\" fill=\"none\"/></g>"
+  ],
+  "contract": [
+    90,
+    108,
+    "<g stroke=\"#293e58\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M8 4 H60 L83 27 V103 H8 Z\" fill=\"#fff6e1\"/><path d=\"M60 4 V27 H83\" fill=\"none\"/><path d=\"M19 43 H68 M19 54 H70 M19 65 H58 M19 76 H43\" fill=\"none\"/><polygon points=\"59,79 70,79 73,99 65,93 57,98\" fill=\"#40a39b\"/><circle cx=\"65\" cy=\"80\" r=\"9\" fill=\"#e7b34f\"/></g>"
+  ],
+  "intentdoc": [
+    90,
+    108,
+    "<g stroke=\"#293e58\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M8 4 H60 L83 27 V103 H8 Z\" fill=\"#fff6e1\"/><path d=\"M60 4 V27 H83\" fill=\"none\"/><path d=\"M19 43 H68 M19 54 H70 M19 65 H58 M19 76 H43\" fill=\"none\"/><rect x=\"19\" y=\"12\" width=\"27\" height=\"17\" rx=\"3\" fill=\"#e7b34f\"/><circle cx=\"68\" cy=\"90\" r=\"5\" fill=\"#40a39b\"/></g>"
+  ],
+  "bot": [
+    94,
+    94,
+    "<g stroke=\"#293e58\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M47 25 V14\" fill=\"none\"/><circle cx=\"47\" cy=\"9\" r=\"5\" fill=\"#86adc4\"/><rect x=\"4\" y=\"47\" width=\"13\" height=\"24\" rx=\"4\" fill=\"#90a7ba\"/><rect x=\"77\" y=\"47\" width=\"13\" height=\"24\" rx=\"4\" fill=\"#90a7ba\"/><rect x=\"13\" y=\"28\" width=\"68\" height=\"55\" rx=\"10\" fill=\"#c2d5e6\"/><circle cx=\"33\" cy=\"51\" r=\"6\" fill=\"#40a39b\"/><circle cx=\"60\" cy=\"51\" r=\"6\" fill=\"#40a39b\"/><path d=\"M35 66 Q48 73 61 65\" fill=\"none\"/></g>"
+  ],
+  "lock": [
+    61,
+    78,
+    "<g stroke=\"#293e58\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M13 32 V22 C13 0 48 0 48 22 V32\" fill=\"#eaf2f9\"/><rect x=\"5\" y=\"30\" width=\"51\" height=\"43\" rx=\"6\" fill=\"#e7b34f\"/><circle cx=\"31\" cy=\"46\" r=\"4\" fill=\"#293e58\"/><path d=\"M31 49 V56\" fill=\"none\"/></g>"
+  ],
+  "scales": [
+    98,
+    80,
+    "<g stroke=\"#293e58\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M48 14 V66 M15 20 L82 10 M16 22 L4 48 H30 Z M80 13 L66 40 H93 Z\" fill=\"none\"/><path d=\"M4 48 Q17 67 30 48Z\" fill=\"#e7b34f\"/><path d=\"M66 40 Q79 56 93 40Z\" fill=\"#e7b34f\"/><rect x=\"30\" y=\"66\" width=\"39\" height=\"8\" rx=\"4\" fill=\"#d0a255\"/><circle cx=\"48\" cy=\"15\" r=\"5\" fill=\"#40a39b\"/></g>"
+  ],
+  "bank": [
+    95,
+    87,
+    "<g stroke=\"#293e58\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"4,24 47,4 90,24 90,30 4,30\" fill=\"#40a39b\"/><rect x=\"12\" y=\"31\" width=\"8\" height=\"41\" rx=\"0\" fill=\"#cae0dc\"/><rect x=\"31\" y=\"31\" width=\"8\" height=\"41\" rx=\"0\" fill=\"#cae0dc\"/><rect x=\"51\" y=\"31\" width=\"8\" height=\"41\" rx=\"0\" fill=\"#cae0dc\"/><rect x=\"70\" y=\"31\" width=\"8\" height=\"41\" rx=\"0\" fill=\"#cae0dc\"/><rect x=\"6\" y=\"74\" width=\"83\" height=\"8\" rx=\"0\" fill=\"#83a6ac\"/></g>"
+  ],
+  "cube": [
+    98,
+    106,
+    "<g stroke=\"#293e58\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"3,27 49,3 95,27 49,53\" fill=\"#8ad4e9\"/><polygon points=\"3,27 49,53 49,102 3,76\" fill=\"#2c5b97\"/><polygon points=\"49,53 95,27 95,76 49,102\" fill=\"#4292ae\"/><g stroke=\"#b9e7f4\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M49 9 V47 M9 30 L44 51 V92 M55 51 L89 32\" fill=\"none\"/></g></g>"
+  ],
+  "cube1": [
+    98,
+    106,
+    "<g stroke=\"#293e58\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"3,27 49,3 95,27 49,53\" fill=\"#a3bfd8\"/><polygon points=\"3,27 49,53 49,102 3,76\" fill=\"#587699\"/><polygon points=\"49,53 95,27 95,76 49,102\" fill=\"#457387\"/></g>"
+  ],
+  "cube2": [
+    98,
+    106,
+    "<g stroke=\"#293e58\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"3,27 49,3 95,27 49,53\" fill=\"#a3d6d8\"/><polygon points=\"3,27 49,53 49,102 3,76\" fill=\"#547991\"/><polygon points=\"49,53 95,27 95,76 49,102\" fill=\"#538987\"/></g>"
+  ],
+  "cube3": [
+    98,
+    106,
+    "<g stroke=\"#293e58\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"3,27 49,3 95,27 49,53\" fill=\"#b7d6a3\"/><polygon points=\"3,27 49,53 49,102 3,76\" fill=\"#537f91\"/><polygon points=\"49,53 95,27 95,76 49,102\" fill=\"#849f72\"/></g>"
+  ],
+  "cube4": [
+    98,
+    106,
+    "<g stroke=\"#293e58\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"3,27 49,3 95,27 49,53\" fill=\"#eaca92\"/><polygon points=\"3,27 49,53 49,102 3,76\" fill=\"#bd956c\"/><polygon points=\"49,53 95,27 95,76 49,102\" fill=\"#b79777\"/></g>"
+  ],
+  "cube5": [
+    98,
+    106,
+    "<g stroke=\"#293e58\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"3,27 49,3 95,27 49,53\" fill=\"#eac1c8\"/><polygon points=\"3,27 49,53 49,102 3,76\" fill=\"#a392a8\"/><polygon points=\"49,53 95,27 95,76 49,102\" fill=\"#c5959e\"/></g>"
+  ],
+  "router": [
+    85,
+    85,
+    "<g stroke=\"#293e58\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"42\" cy=\"42\" r=\"38\" fill=\"#324e68\"/><g stroke=\"white\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M18 28 H28 Q35 28 43 42 T58 56 H66 M59 49 L66 56 L59 63 M18 55 H28 Q34 55 43 41 T58 27 H66 M59 20 L66 27 L59 34\" fill=\"none\"/></g></g>"
+  ],
+  "pool": [
+    60,
+    69,
+    "<g stroke=\"#293e58\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M6 17 C6 3 54 3 54 17 V53 C54 67 6 67 6 53 Z\" fill=\"#cfdbdc\"/><path d=\"M6 17 C6 30 54 30 54 17 M6 44 C8 56 53 56 54 44\" fill=\"none\"/></g>"
+  ],
+  "passStamp": [
+    124,
+    66,
+    "<g stroke=\"#293e58\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><g transform=\"rotate(-8 62 33)\"><g stroke=\"#397951\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"8\" y=\"10\" width=\"108\" height=\"47\" rx=\"6\" fill=\"#eef7ef\"/><path d=\"M36 33 l14 12 34 -26\" fill=\"none\"/></g></g></g>"
+  ]
+}

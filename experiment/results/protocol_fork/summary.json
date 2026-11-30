@@ -1,0 +1,49 @@
+{
+  "n": 36,
+  "manifest": {
+    "block": 26499917,
+    "block_hash": "3f9cf86316010fd9f9c57e24bf72eb41a0c863bf240027cd86f831be9806f8eb",
+    "client": "anvil/v1.10.0",
+    "contracts": {
+      "WETH": {
+        "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+        "code_hash": "d0a06b12ac47863b5c7be4185c2deaad1c61557033f56c7d4ea74429cbb25e23"
+      },
+      "USDC": {
+        "address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+        "code_hash": "d80d4b7c890cb9d6a4893e6b52bc34b56b25335cb13716e0d1d31383e6b41505"
+      },
+      "DAI": {
+        "address": "0x6B175474E89094C44Da98b954EedeAC495271d0F",
+        "code_hash": "4e36f96ee1667a663dfaac57c4d185a0e369a3a217e0079d49620f34f85d1ac7"
+      },
+      "Router02": {
+        "address": "0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D",
+        "code_hash": "a324bc7db3d091b6f1a2d526e48a9c7039e03b3cc35f7d44b15ac7a1544c11d2"
+      },
+      "Factory": {
+        "address": "0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f",
+        "code_hash": "bab145d02e7005f0d84c6c1639d39b799b0ea16df99ebbdaf5a14d9da820b4e0"
+      }
+    }
+  },
+  "outcome": {
+    "transfer": {
+      "eligible": 4,
+      "arg_reject": 4
+    },
+    "approval": {
+      "eligible": 4,
+      "arg_reject": 4
+    },
+    "exact-input": {
+      "eligible": 4,
+      "revert": 4,
+      "arg_reject": 4
+    },
+    "exact-output": {
+      "eligible": 4,
+      "revert": 4
+    }
+  }
+}

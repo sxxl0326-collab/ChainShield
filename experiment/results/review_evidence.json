@@ -1,0 +1,114 @@
+{
+  "settlement": {
+    "steth_tolerance_only_and_positive": {
+      "0": [
+        8,
+        8
+      ],
+      "1": [
+        42,
+        33
+      ],
+      "2": [
+        47,
+        38
+      ]
+    },
+    "finite_usdc_amount_pass": 12,
+    "zero_residual_by_output_size": {
+      "1000000000000000": 1,
+      "3000000000000000": 1,
+      "9000000000000000": 1
+    }
+  },
+  "order_controls": {
+    "1": {
+      "random_expected_catalogs": 26.273809523809526,
+      "quote_catalogs": 44,
+      "quote_replays": 113,
+      "rank_then_prune_catalogs": 46,
+      "rank_then_prune_replays": 113
+    },
+    "3": {
+      "random_expected_catalogs": 42.72142857142857,
+      "quote_catalogs": 56,
+      "quote_replays": 142,
+      "rank_then_prune_catalogs": 56,
+      "rank_then_prune_replays": 135
+    },
+    "7": {
+      "random_expected_catalogs": 55.25,
+      "quote_catalogs": 56,
+      "quote_replays": 174,
+      "rank_then_prune_catalogs": 56,
+      "rank_then_prune_replays": 135
+    },
+    "15": {
+      "random_expected_catalogs": 56.0,
+      "quote_catalogs": 56,
+      "quote_replays": 190,
+      "rank_then_prune_catalogs": 56,
+      "rank_then_prune_replays": 135
+    }
+  },
+  "enabled_keys_of_eight": {
+    "0": {
+      "subsets": 1,
+      "mean_replays": 258.0
+    },
+    "2": {
+      "subsets": 28,
+      "mean_replays": 222.32142857142858
+    },
+    "4": {
+      "subsets": 70,
+      "mean_replays": 193.72857142857143
+    },
+    "6": {
+      "subsets": 28,
+      "mean_replays": 171.96428571428572
+    },
+    "8": {
+      "subsets": 1,
+      "mean_replays": 157.0
+    }
+  },
+  "original_model_cohorts": {
+    "qwen2.5:1.5b": {
+      "initial": 9,
+      "raw_violations": 10,
+      "argument_violations": 0,
+      "state_violations": 0,
+      "fixed_final": 27,
+      "generic-retry": 11,
+      "witness-retry": 11
+    },
+    "gemma3:4b": {
+      "initial": 15,
+      "raw_violations": 11,
+      "argument_violations": 1,
+      "state_violations": 0,
+      "fixed_final": 32,
+      "generic-retry": 15,
+      "witness-retry": 21
+    }
+  },
+  "uncached_16_route_median_ms": {
+    "fixed": 3250.6511,
+    "prune": 807.1126
+  },
+  "deterministic_reexecution": {
+    "qwen2.5:1.5b": {
+      "completed": 27,
+      "violations": 0,
+      "repair_attempts": 23,
+      "requests": 32
+    },
+    "gemma3:4b": {
+      "completed": 32,
+      "violations": 0,
+      "repair_attempts": 17,
+      "requests": 32
+    }
+  }
+}

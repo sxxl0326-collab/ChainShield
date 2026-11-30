@@ -1,0 +1,122 @@
+{
+  "1": {
+    "fixed": {
+      "n": 64,
+      "feasible": 56,
+      "qualified": 28,
+      "replays": 113,
+      "skipped": 0
+    },
+    "dedup": {
+      "n": 64,
+      "feasible": 56,
+      "qualified": 28,
+      "replays": 113,
+      "skipped": 0
+    },
+    "prune": {
+      "n": 64,
+      "feasible": 56,
+      "qualified": 31,
+      "replays": 113,
+      "skipped": 26
+    },
+    "singleton": {
+      "n": 64,
+      "feasible": 56,
+      "qualified": 28,
+      "replays": 113,
+      "skipped": 0
+    }
+  },
+  "3": {
+    "fixed": {
+      "n": 64,
+      "feasible": 56,
+      "qualified": 42,
+      "replays": 174,
+      "skipped": 0
+    },
+    "dedup": {
+      "n": 64,
+      "feasible": 56,
+      "qualified": 42,
+      "replays": 174,
+      "skipped": 0
+    },
+    "prune": {
+      "n": 64,
+      "feasible": 56,
+      "qualified": 55,
+      "replays": 156,
+      "skipped": 94
+    },
+    "singleton": {
+      "n": 64,
+      "feasible": 56,
+      "qualified": 42,
+      "replays": 174,
+      "skipped": 0
+    }
+  },
+  "7": {
+    "fixed": {
+      "n": 64,
+      "feasible": 56,
+      "qualified": 55,
+      "replays": 241,
+      "skipped": 0
+    },
+    "dedup": {
+      "n": 64,
+      "feasible": 56,
+      "qualified": 55,
+      "replays": 241,
+      "skipped": 0
+    },
+    "prune": {
+      "n": 64,
+      "feasible": 56,
+      "qualified": 56,
+      "replays": 157,
+      "skipped": 101
+    },
+    "singleton": {
+      "n": 64,
+      "feasible": 56,
+      "qualified": 55,
+      "replays": 241,
+      "skipped": 0
+    }
+  },
+  "15": {
+    "fixed": {
+      "n": 64,
+      "feasible": 56,
+      "qualified": 56,
+      "replays": 258,
+      "skipped": 0
+    },
+    "dedup": {
+      "n": 64,
+      "feasible": 56,
+      "qualified": 56,
+      "replays": 258,
+      "skipped": 0
+    },
+    "prune": {
+      "n": 64,
+      "feasible": 56,
+      "qualified": 56,
+      "replays": 157,
+      "skipped": 101
+    },
+    "singleton": {
+      "n": 64,
+      "feasible": 56,
+      "qualified": 56,
+      "replays": 258,
+      "skipped": 0
+    }
+  }
+}

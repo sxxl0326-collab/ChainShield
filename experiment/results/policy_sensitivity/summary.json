@@ -1,0 +1,34 @@
+{
+  "steth_n": 47,
+  "accepted_by_tolerance": {
+    "0": 8,
+    "1": 42,
+    "2": 47
+  },
+  "zero_share_nominal_amounts": {
+    "1": 9
+  },
+  "fee_control": {
+    "amount": 10000,
+    "debit": 10000,
+    "credit": 9900,
+    "fee": 100,
+    "pre": [
+      1000000,
+      0,
+      0
+    ],
+    "post": [
+      990000,
+      9900,
+      100
+    ],
+    "passes_2": false
+  },
+  "spender_allowance": {
+    "orders": 72,
+    "qualified": 18,
+    "replays": 72,
+    "unsafe_skips": 54
+  }
+}

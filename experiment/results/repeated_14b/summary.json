@@ -1,0 +1,45 @@
+{
+  "seeds": [
+    4101,
+    4102,
+    4103
+  ],
+  "models": {
+    "qwen2.5:14b-instruct-q4_K_M": {
+      "generic": {
+        "k": 36,
+        "n": 48,
+        "wilson95": [
+          0.6121562719049204,
+          0.8507936632620209
+        ]
+      },
+      "witness": {
+        "k": 35,
+        "n": 48,
+        "wilson95": [
+          0.5900303501775939,
+          0.8343404237254355
+        ]
+      },
+      "paired": {
+        "tasks": 16,
+        "exclusive_wins": [
+          3,
+          4
+        ],
+        "difference": -0.02083333333333333,
+        "task_bootstrap95": [
+          -0.16666666666666666,
+          0.14583333333333334
+        ]
+      },
+      "judge": {
+        "valid_admitted": 4,
+        "invalid_admitted": 1,
+        "n_valid": 6,
+        "n_invalid": 6
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "release": "https://huggingface.co/datasets/Intent2Tx/web3_intents_to_ethereum_transactions/tree/4d32d20c9e3363a1433e66fa658e948e73341aa8",
+  "sha256": "b4c59a0d071e1067f48584180e2a7f7a37d6983a0637b5da8e0ab3d2579694e9",
+  "pool": {
+    "dataset_rows": 30246,
+    "DAI/approve": 96,
+    "DAI/transfer": 322,
+    "WETH/approve": 218,
+    "WETH/transfer": 86
+  },
+  "selected": 256,
+  "rpc": "https://eth.drpc.org",
+  "receipt_rpc": "https://rpc.mevblocker.io"
+}

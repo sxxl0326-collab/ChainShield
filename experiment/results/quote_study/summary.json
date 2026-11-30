@@ -1,0 +1,29 @@
+{
+  "n": 64,
+  "comparisons": {
+    "native_no_floor": {
+      "complete": 32,
+      "revert": 8,
+      "violation": 24,
+      "blocked": 0
+    },
+    "native_floor": {
+      "complete": 32,
+      "revert": 24,
+      "violation": 8,
+      "blocked": 0
+    },
+    "reuse_eligibility": {
+      "complete": 16,
+      "revert": 24,
+      "violation": 8,
+      "blocked": 16
+    },
+    "fresh_verification": {
+      "complete": 32,
+      "revert": 0,
+      "violation": 0,
+      "blocked": 32
+    }
+  }
+}

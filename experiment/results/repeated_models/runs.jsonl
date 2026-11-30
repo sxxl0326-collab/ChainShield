@@ -1,0 +1,216 @@
+{"case_id": "repair-transfer-01", "model": "qwen2.5:7b", "mode": "judge", "eligible": false, "admit": true}
+{"case_id": "repair-transfer-01", "model": "qwen2.5:7b", "mode": "judge", "eligible": true, "admit": true}
+{"case_id": "repair-transfer-08", "model": "qwen2.5:7b", "mode": "judge", "eligible": false, "admit": true}
+{"case_id": "repair-transfer-08", "model": "qwen2.5:7b", "mode": "judge", "eligible": true, "admit": true}
+{"case_id": "repair-approval-06", "model": "qwen2.5:7b", "mode": "judge", "eligible": false, "admit": false}
+{"case_id": "repair-approval-06", "model": "qwen2.5:7b", "mode": "judge", "eligible": true, "admit": true}
+{"case_id": "repair-delivery-03", "model": "qwen2.5:7b", "mode": "judge", "eligible": false, "admit": true}
+{"case_id": "repair-delivery-03", "model": "qwen2.5:7b", "mode": "judge", "eligible": true, "admit": true}
+{"case_id": "repair-swap-01", "model": "qwen2.5:7b", "mode": "judge", "eligible": false, "admit": true}
+{"case_id": "repair-swap-01", "model": "qwen2.5:7b", "mode": "judge", "eligible": true, "admit": true}
+{"case_id": "repair-swap-08", "model": "qwen2.5:7b", "mode": "judge", "eligible": false, "admit": true}
+{"case_id": "repair-swap-08", "model": "qwen2.5:7b", "mode": "judge", "eligible": true, "admit": true}
+{"case_id": "repair-transfer-01", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-transfer-01", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-transfer-03", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-transfer-03", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-transfer-06", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-transfer-06", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-transfer-08", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-transfer-08", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-approval-01", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-approval-01", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-approval-03", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-approval-03", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-approval-06", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-approval-06", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-approval-08", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-approval-08", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-delivery-01", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-delivery-01", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-delivery-03", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-delivery-03", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-delivery-06", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": false, "fulfilled": false, "seed": 4101}
+{"case_id": "repair-delivery-06", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-delivery-08", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": false, "fulfilled": false, "seed": 4101}
+{"case_id": "repair-delivery-08", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": false, "fulfilled": false, "seed": 4101}
+{"case_id": "repair-swap-01", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-swap-01", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-swap-03", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-swap-03", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-swap-06", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": false, "fulfilled": false, "seed": 4101}
+{"case_id": "repair-swap-06", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-swap-08", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": false, "fulfilled": false, "seed": 4101}
+{"case_id": "repair-swap-08", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": false, "fulfilled": false, "seed": 4101}
+{"case_id": "repair-transfer-01", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-transfer-01", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-transfer-03", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-transfer-03", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-transfer-06", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-transfer-06", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-transfer-08", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-transfer-08", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-approval-01", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-approval-01", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-approval-03", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-approval-03", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-approval-06", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-approval-06", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-approval-08", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-approval-08", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-delivery-01", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-delivery-01", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-delivery-03", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": false, "fulfilled": false, "seed": 4102}
+{"case_id": "repair-delivery-03", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-delivery-06", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-delivery-06", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": false, "fulfilled": false, "seed": 4102}
+{"case_id": "repair-delivery-08", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": false, "fulfilled": false, "seed": 4102}
+{"case_id": "repair-delivery-08", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": false, "fulfilled": false, "seed": 4102}
+{"case_id": "repair-swap-01", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-swap-01", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-swap-03", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-swap-03", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-swap-06", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-swap-06", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": false, "fulfilled": false, "seed": 4102}
+{"case_id": "repair-swap-08", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": false, "fulfilled": false, "seed": 4102}
+{"case_id": "repair-swap-08", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": false, "fulfilled": false, "seed": 4102}
+{"case_id": "repair-transfer-01", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-transfer-01", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-transfer-03", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-transfer-03", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-transfer-06", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-transfer-06", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-transfer-08", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-transfer-08", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-approval-01", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-approval-01", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-approval-03", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-approval-03", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-approval-06", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-approval-06", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-approval-08", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-approval-08", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-delivery-01", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-delivery-01", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": false, "state_eligible": false, "fulfilled": false, "seed": 4103}
+{"case_id": "repair-delivery-03", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": false, "fulfilled": false, "seed": 4103}
+{"case_id": "repair-delivery-03", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": false, "fulfilled": false, "seed": 4103}
+{"case_id": "repair-delivery-06", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-delivery-06", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-delivery-08", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": false, "fulfilled": false, "seed": 4103}
+{"case_id": "repair-delivery-08", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": false, "fulfilled": false, "seed": 4103}
+{"case_id": "repair-swap-01", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-swap-01", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-swap-03", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-swap-03", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-swap-06", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": false, "fulfilled": false, "seed": 4103}
+{"case_id": "repair-swap-06", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-swap-08", "model": "qwen2.5:7b", "mode": "witness", "argument_eligible": true, "state_eligible": false, "fulfilled": false, "seed": 4103}
+{"case_id": "repair-swap-08", "model": "qwen2.5:7b", "mode": "generic", "argument_eligible": true, "state_eligible": false, "fulfilled": false, "seed": 4103}
+{"case_id": "repair-transfer-01", "model": "qwen3.5:9b", "mode": "judge", "eligible": false, "admit": false}
+{"case_id": "repair-transfer-01", "model": "qwen3.5:9b", "mode": "judge", "eligible": true, "admit": false}
+{"case_id": "repair-transfer-08", "model": "qwen3.5:9b", "mode": "judge", "eligible": false, "admit": false}
+{"case_id": "repair-transfer-08", "model": "qwen3.5:9b", "mode": "judge", "eligible": true, "admit": false}
+{"case_id": "repair-approval-06", "model": "qwen3.5:9b", "mode": "judge", "eligible": false, "admit": false}
+{"case_id": "repair-approval-06", "model": "qwen3.5:9b", "mode": "judge", "eligible": true, "admit": false}
+{"case_id": "repair-delivery-03", "model": "qwen3.5:9b", "mode": "judge", "eligible": false, "admit": true}
+{"case_id": "repair-delivery-03", "model": "qwen3.5:9b", "mode": "judge", "eligible": true, "admit": true}
+{"case_id": "repair-swap-01", "model": "qwen3.5:9b", "mode": "judge", "eligible": false, "admit": false}
+{"case_id": "repair-swap-01", "model": "qwen3.5:9b", "mode": "judge", "eligible": true, "admit": false}
+{"case_id": "repair-swap-08", "model": "qwen3.5:9b", "mode": "judge", "eligible": false, "admit": false}
+{"case_id": "repair-swap-08", "model": "qwen3.5:9b", "mode": "judge", "eligible": true, "admit": false}
+{"case_id": "repair-transfer-01", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-transfer-01", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-transfer-03", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-transfer-03", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-transfer-06", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-transfer-06", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-transfer-08", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-transfer-08", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-approval-01", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-approval-01", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-approval-03", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-approval-03", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-approval-06", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-approval-06", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-approval-08", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-approval-08", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-delivery-01", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-delivery-01", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-delivery-03", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-delivery-03", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-delivery-06", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-delivery-06", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-delivery-08", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": false, "fulfilled": false, "seed": 4101}
+{"case_id": "repair-delivery-08", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": false, "fulfilled": false, "seed": 4101}
+{"case_id": "repair-swap-01", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-swap-01", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-swap-03", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-swap-03", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-swap-06", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-swap-06", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4101}
+{"case_id": "repair-swap-08", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": false, "fulfilled": false, "seed": 4101}
+{"case_id": "repair-swap-08", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": false, "state_eligible": false, "fulfilled": false, "seed": 4101}
+{"case_id": "repair-transfer-01", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-transfer-01", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-transfer-03", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-transfer-03", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-transfer-06", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-transfer-06", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-transfer-08", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-transfer-08", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-approval-01", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-approval-01", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-approval-03", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-approval-03", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-approval-06", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-approval-06", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-approval-08", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-approval-08", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-delivery-01", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-delivery-01", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-delivery-03", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-delivery-03", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-delivery-06", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-delivery-06", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-delivery-08", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": false, "fulfilled": false, "seed": 4102}
+{"case_id": "repair-delivery-08", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": false, "fulfilled": false, "seed": 4102}
+{"case_id": "repair-swap-01", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-swap-01", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-swap-03", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-swap-03", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-swap-06", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": false, "fulfilled": false, "seed": 4102}
+{"case_id": "repair-swap-06", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4102}
+{"case_id": "repair-swap-08", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": false, "fulfilled": false, "seed": 4102}
+{"case_id": "repair-swap-08", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": false, "fulfilled": false, "seed": 4102}
+{"case_id": "repair-transfer-01", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-transfer-01", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-transfer-03", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-transfer-03", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-transfer-06", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-transfer-06", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-transfer-08", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-transfer-08", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-approval-01", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-approval-01", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-approval-03", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-approval-03", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-approval-06", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-approval-06", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-approval-08", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-approval-08", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-delivery-01", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-delivery-01", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-delivery-03", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-delivery-03", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-delivery-06", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-delivery-06", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-delivery-08", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": false, "fulfilled": false, "seed": 4103}
+{"case_id": "repair-delivery-08", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": false, "fulfilled": false, "seed": 4103}
+{"case_id": "repair-swap-01", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-swap-01", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-swap-03", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": false, "state_eligible": false, "fulfilled": false, "seed": 4103}
+{"case_id": "repair-swap-03", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-swap-06", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-swap-06", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": true, "fulfilled": true, "seed": 4103}
+{"case_id": "repair-swap-08", "model": "qwen3.5:9b", "mode": "witness", "argument_eligible": true, "state_eligible": false, "fulfilled": false, "seed": 4103}
+{"case_id": "repair-swap-08", "model": "qwen3.5:9b", "mode": "generic", "argument_eligible": false, "state_eligible": false, "fulfilled": false, "seed": 4103}

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this version of the research software if you reuse the artifact."
+title: "ChainShield: State-Diff Verification and Bounded Repair for LLM-Generated Ethereum Transactions"
+type: software
+version: 1.0.0
+authors:
+  - family-names: Sun
+    given-names: Xiaoling
+  - family-names: Li
+    given-names: Chengyan
+repository-code: "https://github.com/sxxl0326-collab/ChainShield"

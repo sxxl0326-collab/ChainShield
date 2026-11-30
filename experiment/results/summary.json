@@ -1,0 +1,129 @@
+{
+  "environment": {
+    "python": "3.11.9",
+    "system": "Windows-10-10.0.26200-SP0",
+    "web3": "7.16.0",
+    "eth-tester": "0.13.0b1",
+    "py-evm": "0.12.1b1",
+    "vyper": "0.4.3"
+  },
+  "methods": {
+    "unchecked": {
+      "stress_accepted_by_family": {
+        "transfer": 15,
+        "approval": 15,
+        "delivery": 15,
+        "swap": 15
+      },
+      "stress_accepted_violations": 60,
+      "stress_total": 60,
+      "routine_completions": 40,
+      "routine_total": 60,
+      "routine_accepted_violations": 20,
+      "recoveries": 0,
+      "initial_violations": 80,
+      "median_verification_ms": null
+    },
+    "arguments": {
+      "stress_accepted_by_family": {
+        "transfer": 0,
+        "approval": 0,
+        "delivery": 15,
+        "swap": 15
+      },
+      "stress_accepted_violations": 30,
+      "stress_total": 60,
+      "routine_completions": 40,
+      "routine_total": 60,
+      "routine_accepted_violations": 10,
+      "recoveries": 0,
+      "initial_violations": 80,
+      "median_verification_ms": null
+    },
+    "fixed-3": {
+      "stress_accepted_by_family": {
+        "transfer": 0,
+        "approval": 0,
+        "delivery": 0,
+        "swap": 0
+      },
+      "stress_accepted_violations": 0,
+      "stress_total": 60,
+      "routine_completions": 60,
+      "routine_total": 60,
+      "routine_accepted_violations": 0,
+      "recoveries": 72,
+      "initial_violations": 80,
+      "median_verification_ms": 330.26
+    },
+    "guided-0": {
+      "stress_accepted_by_family": {
+        "transfer": 0,
+        "approval": 0,
+        "delivery": 0,
+        "swap": 0
+      },
+      "stress_accepted_violations": 0,
+      "stress_total": 60,
+      "routine_completions": 40,
+      "routine_total": 60,
+      "routine_accepted_violations": 0,
+      "recoveries": 0,
+      "initial_violations": 80,
+      "median_verification_ms": 209.16
+    },
+    "guided-1": {
+      "stress_accepted_by_family": {
+        "transfer": 0,
+        "approval": 0,
+        "delivery": 0,
+        "swap": 0
+      },
+      "stress_accepted_violations": 0,
+      "stress_total": 60,
+      "routine_completions": 60,
+      "routine_total": 60,
+      "routine_accepted_violations": 0,
+      "recoveries": 64,
+      "initial_violations": 80,
+      "median_verification_ms": 362.33
+    },
+    "guided-2": {
+      "stress_accepted_by_family": {
+        "transfer": 0,
+        "approval": 0,
+        "delivery": 0,
+        "swap": 0
+      },
+      "stress_accepted_violations": 0,
+      "stress_total": 60,
+      "routine_completions": 60,
+      "routine_total": 60,
+      "routine_accepted_violations": 0,
+      "recoveries": 72,
+      "initial_violations": 80,
+      "median_verification_ms": 362.33
+    },
+    "guided-3": {
+      "stress_accepted_by_family": {
+        "transfer": 0,
+        "approval": 0,
+        "delivery": 0,
+        "swap": 0
+      },
+      "stress_accepted_violations": 0,
+      "stress_total": 60,
+      "routine_completions": 60,
+      "routine_total": 60,
+      "routine_accepted_violations": 0,
+      "recoveries": 72,
+      "initial_violations": 80,
+      "median_verification_ms": 362.33
+    }
+  },
+  "guided_cycle_ms": {
+    "n": 216,
+    "median": 209.69,
+    "p95": 296.15
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "initial_and_fixed": {
+    "qwen2.5:1.5b": {
+      "originals": 32,
+      "initial_complete": 9,
+      "paired_rejections": 23,
+      "unparseable": 0,
+      "fixed_recovered": 18
+    },
+    "gemma3:4b": {
+      "originals": 32,
+      "initial_complete": 15,
+      "paired_rejections": 17,
+      "unparseable": 0,
+      "fixed_recovered": 17
+    }
+  }
+}

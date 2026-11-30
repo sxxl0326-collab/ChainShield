@@ -1,0 +1,1426 @@
+{
+  "checkpoint": "9cd4569d2cc9be7987ebdb6425b1b7e62612bd98fe8f55161be7c577867e3e22",
+  "samples": [
+    1364,
+    655,
+    616,
+    450,
+    1227
+  ],
+  "checked_replays": 80,
+  "invalid_grouping_rejected": true,
+  "terms": [
+    {
+      "route": [
+        0,
+        0
+      ],
+      "rate_fee_allowance_capacity": [
+        9200,
+        0,
+        10000,
+        10000
+      ]
+    },
+    {
+      "route": [
+        0,
+        1
+      ],
+      "rate_fee_allowance_capacity": [
+        9200,
+        1,
+        10000,
+        10000
+      ]
+    },
+    {
+      "route": [
+        0,
+        2
+      ],
+      "rate_fee_allowance_capacity": [
+        9200,
+        3,
+        10000,
+        10000
+      ]
+    },
+    {
+      "route": [
+        0,
+        3
+      ],
+      "rate_fee_allowance_capacity": [
+        9200,
+        7,
+        10000,
+        10000
+      ]
+    },
+    {
+      "route": [
+        1,
+        0
+      ],
+      "rate_fee_allowance_capacity": [
+        9600,
+        0,
+        10000,
+        10000
+      ]
+    },
+    {
+      "route": [
+        1,
+        1
+      ],
+      "rate_fee_allowance_capacity": [
+        9600,
+        1,
+        10000,
+        10000
+      ]
+    },
+    {
+      "route": [
+        1,
+        2
+      ],
+      "rate_fee_allowance_capacity": [
+        9600,
+        3,
+        10000,
+        10000
+      ]
+    },
+    {
+      "route": [
+        1,
+        3
+      ],
+      "rate_fee_allowance_capacity": [
+        9600,
+        7,
+        10000,
+        10000
+      ]
+    },
+    {
+      "route": [
+        2,
+        0
+      ],
+      "rate_fee_allowance_capacity": [
+        10000,
+        0,
+        10000,
+        10000
+      ]
+    },
+    {
+      "route": [
+        2,
+        1
+      ],
+      "rate_fee_allowance_capacity": [
+        10000,
+        1,
+        10000,
+        10000
+      ]
+    },
+    {
+      "route": [
+        2,
+        2
+      ],
+      "rate_fee_allowance_capacity": [
+        10000,
+        3,
+        10000,
+        10000
+      ]
+    },
+    {
+      "route": [
+        2,
+        3
+      ],
+      "rate_fee_allowance_capacity": [
+        10000,
+        7,
+        10000,
+        10000
+      ]
+    },
+    {
+      "route": [
+        3,
+        0
+      ],
+      "rate_fee_allowance_capacity": [
+        10300,
+        0,
+        10000,
+        10000
+      ]
+    },
+    {
+      "route": [
+        3,
+        1
+      ],
+      "rate_fee_allowance_capacity": [
+        10300,
+        1,
+        10000,
+        10000
+      ]
+    },
+    {
+      "route": [
+        3,
+        2
+      ],
+      "rate_fee_allowance_capacity": [
+        10300,
+        3,
+        10000,
+        10000
+      ]
+    },
+    {
+      "route": [
+        3,
+        3
+      ],
+      "rate_fee_allowance_capacity": [
+        10300,
+        7,
+        10000,
+        10000
+      ]
+    }
+  ],
+  "runtime_hashes": {
+    "0x510C6297cC30A058F41eb4AF1BFC9953EaD8b577": "ad56dc600322fe571fe1bf59f228619d7b9ff9516da9f6d2f3b257c3f71567e6",
+    "0xbfce6B877Ebff977bB6e80B24FbBb7bC4eBcA4df": "ad56dc600322fe571fe1bf59f228619d7b9ff9516da9f6d2f3b257c3f71567e6",
+    "0x6595b34ED0a270B10a586FC1EA22030A95386f1e": "ad56dc600322fe571fe1bf59f228619d7b9ff9516da9f6d2f3b257c3f71567e6",
+    "0xaC361518Bb9535D0E3172DC45a4e56d71a7FDFc4": "ad56dc600322fe571fe1bf59f228619d7b9ff9516da9f6d2f3b257c3f71567e6",
+    "0x9F4dcd09DE62E1985807C74716dBB6768CE26892": "ad56dc600322fe571fe1bf59f228619d7b9ff9516da9f6d2f3b257c3f71567e6",
+    "0xa28aFDa14Be5789564aE5fA03665c4180e3c680b": "ad56dc600322fe571fe1bf59f228619d7b9ff9516da9f6d2f3b257c3f71567e6",
+    "0xdB587ef6aaA16b5719CDd3AaB316F0E70473e9Be": "ad56dc600322fe571fe1bf59f228619d7b9ff9516da9f6d2f3b257c3f71567e6",
+    "0x64f9793f73b1613fD399c333D68970C9515D94D4": "ad56dc600322fe571fe1bf59f228619d7b9ff9516da9f6d2f3b257c3f71567e6",
+    "0x1DCCF77FE491282EB61B3b920189D7ec9Ce3B221": "ad56dc600322fe571fe1bf59f228619d7b9ff9516da9f6d2f3b257c3f71567e6",
+    "0x3423B8c21222AaC7bCFAa3B330e651F74E0D6188": "ad56dc600322fe571fe1bf59f228619d7b9ff9516da9f6d2f3b257c3f71567e6",
+    "0x4a61962c634c8c1F3841Fe350bC7C2D38b01D376": "ad56dc600322fe571fe1bf59f228619d7b9ff9516da9f6d2f3b257c3f71567e6",
+    "0xCF7A306338f67D609932aB3f309A2C8FEa76ea85": "ad56dc600322fe571fe1bf59f228619d7b9ff9516da9f6d2f3b257c3f71567e6",
+    "0x18ABd76E471dB6a75A307bf4dD53ceA89A975B1A": "ad56dc600322fe571fe1bf59f228619d7b9ff9516da9f6d2f3b257c3f71567e6",
+    "0xD7d31f306fBefaC7ABb38A7486A5C37c6e0655b8": "ad56dc600322fe571fe1bf59f228619d7b9ff9516da9f6d2f3b257c3f71567e6",
+    "0x4043F2eC263b1Fe18Efdf55090cFBf9225Ad6597": "ad56dc600322fe571fe1bf59f228619d7b9ff9516da9f6d2f3b257c3f71567e6",
+    "0x4c5f214B4CfEb37F06ee81Ad7e2b901cCa3ec215": "ad56dc600322fe571fe1bf59f228619d7b9ff9516da9f6d2f3b257c3f71567e6"
+  },
+  "checks": [
+    {
+      "route": [
+        0,
+        0
+      ],
+      "amount": 1364,
+      "predicted": [
+        1364,
+        1254
+      ],
+      "measured": [
+        1364,
+        1254
+      ]
+    },
+    {
+      "route": [
+        0,
+        1
+      ],
+      "amount": 1364,
+      "predicted": [
+        1365,
+        1254
+      ],
+      "measured": [
+        1365,
+        1254
+      ]
+    },
+    {
+      "route": [
+        0,
+        2
+      ],
+      "amount": 1364,
+      "predicted": [
+        1367,
+        1254
+      ],
+      "measured": [
+        1367,
+        1254
+      ]
+    },
+    {
+      "route": [
+        0,
+        3
+      ],
+      "amount": 1364,
+      "predicted": [
+        1371,
+        1254
+      ],
+      "measured": [
+        1371,
+        1254
+      ]
+    },
+    {
+      "route": [
+        1,
+        0
+      ],
+      "amount": 1364,
+      "predicted": [
+        1364,
+        1309
+      ],
+      "measured": [
+        1364,
+        1309
+      ]
+    },
+    {
+      "route": [
+        1,
+        1
+      ],
+      "amount": 1364,
+      "predicted": [
+        1365,
+        1309
+      ],
+      "measured": [
+        1365,
+        1309
+      ]
+    },
+    {
+      "route": [
+        1,
+        2
+      ],
+      "amount": 1364,
+      "predicted": [
+        1367,
+        1309
+      ],
+      "measured": [
+        1367,
+        1309
+      ]
+    },
+    {
+      "route": [
+        1,
+        3
+      ],
+      "amount": 1364,
+      "predicted": [
+        1371,
+        1309
+      ],
+      "measured": [
+        1371,
+        1309
+      ]
+    },
+    {
+      "route": [
+        2,
+        0
+      ],
+      "amount": 1364,
+      "predicted": [
+        1364,
+        1364
+      ],
+      "measured": [
+        1364,
+        1364
+      ]
+    },
+    {
+      "route": [
+        2,
+        1
+      ],
+      "amount": 1364,
+      "predicted": [
+        1365,
+        1364
+      ],
+      "measured": [
+        1365,
+        1364
+      ]
+    },
+    {
+      "route": [
+        2,
+        2
+      ],
+      "amount": 1364,
+      "predicted": [
+        1367,
+        1364
+      ],
+      "measured": [
+        1367,
+        1364
+      ]
+    },
+    {
+      "route": [
+        2,
+        3
+      ],
+      "amount": 1364,
+      "predicted": [
+        1371,
+        1364
+      ],
+      "measured": [
+        1371,
+        1364
+      ]
+    },
+    {
+      "route": [
+        3,
+        0
+      ],
+      "amount": 1364,
+      "predicted": [
+        1364,
+        1404
+      ],
+      "measured": [
+        1364,
+        1404
+      ]
+    },
+    {
+      "route": [
+        3,
+        1
+      ],
+      "amount": 1364,
+      "predicted": [
+        1365,
+        1404
+      ],
+      "measured": [
+        1365,
+        1404
+      ]
+    },
+    {
+      "route": [
+        3,
+        2
+      ],
+      "amount": 1364,
+      "predicted": [
+        1367,
+        1404
+      ],
+      "measured": [
+        1367,
+        1404
+      ]
+    },
+    {
+      "route": [
+        3,
+        3
+      ],
+      "amount": 1364,
+      "predicted": [
+        1371,
+        1404
+      ],
+      "measured": [
+        1371,
+        1404
+      ]
+    },
+    {
+      "route": [
+        0,
+        0
+      ],
+      "amount": 655,
+      "predicted": [
+        655,
+        602
+      ],
+      "measured": [
+        655,
+        602
+      ]
+    },
+    {
+      "route": [
+        0,
+        1
+      ],
+      "amount": 655,
+      "predicted": [
+        656,
+        602
+      ],
+      "measured": [
+        656,
+        602
+      ]
+    },
+    {
+      "route": [
+        0,
+        2
+      ],
+      "amount": 655,
+      "predicted": [
+        658,
+        602
+      ],
+      "measured": [
+        658,
+        602
+      ]
+    },
+    {
+      "route": [
+        0,
+        3
+      ],
+      "amount": 655,
+      "predicted": [
+        662,
+        602
+      ],
+      "measured": [
+        662,
+        602
+      ]
+    },
+    {
+      "route": [
+        1,
+        0
+      ],
+      "amount": 655,
+      "predicted": [
+        655,
+        628
+      ],
+      "measured": [
+        655,
+        628
+      ]
+    },
+    {
+      "route": [
+        1,
+        1
+      ],
+      "amount": 655,
+      "predicted": [
+        656,
+        628
+      ],
+      "measured": [
+        656,
+        628
+      ]
+    },
+    {
+      "route": [
+        1,
+        2
+      ],
+      "amount": 655,
+      "predicted": [
+        658,
+        628
+      ],
+      "measured": [
+        658,
+        628
+      ]
+    },
+    {
+      "route": [
+        1,
+        3
+      ],
+      "amount": 655,
+      "predicted": [
+        662,
+        628
+      ],
+      "measured": [
+        662,
+        628
+      ]
+    },
+    {
+      "route": [
+        2,
+        0
+      ],
+      "amount": 655,
+      "predicted": [
+        655,
+        655
+      ],
+      "measured": [
+        655,
+        655
+      ]
+    },
+    {
+      "route": [
+        2,
+        1
+      ],
+      "amount": 655,
+      "predicted": [
+        656,
+        655
+      ],
+      "measured": [
+        656,
+        655
+      ]
+    },
+    {
+      "route": [
+        2,
+        2
+      ],
+      "amount": 655,
+      "predicted": [
+        658,
+        655
+      ],
+      "measured": [
+        658,
+        655
+      ]
+    },
+    {
+      "route": [
+        2,
+        3
+      ],
+      "amount": 655,
+      "predicted": [
+        662,
+        655
+      ],
+      "measured": [
+        662,
+        655
+      ]
+    },
+    {
+      "route": [
+        3,
+        0
+      ],
+      "amount": 655,
+      "predicted": [
+        655,
+        674
+      ],
+      "measured": [
+        655,
+        674
+      ]
+    },
+    {
+      "route": [
+        3,
+        1
+      ],
+      "amount": 655,
+      "predicted": [
+        656,
+        674
+      ],
+      "measured": [
+        656,
+        674
+      ]
+    },
+    {
+      "route": [
+        3,
+        2
+      ],
+      "amount": 655,
+      "predicted": [
+        658,
+        674
+      ],
+      "measured": [
+        658,
+        674
+      ]
+    },
+    {
+      "route": [
+        3,
+        3
+      ],
+      "amount": 655,
+      "predicted": [
+        662,
+        674
+      ],
+      "measured": [
+        662,
+        674
+      ]
+    },
+    {
+      "route": [
+        0,
+        0
+      ],
+      "amount": 616,
+      "predicted": [
+        616,
+        566
+      ],
+      "measured": [
+        616,
+        566
+      ]
+    },
+    {
+      "route": [
+        0,
+        1
+      ],
+      "amount": 616,
+      "predicted": [
+        617,
+        566
+      ],
+      "measured": [
+        617,
+        566
+      ]
+    },
+    {
+      "route": [
+        0,
+        2
+      ],
+      "amount": 616,
+      "predicted": [
+        619,
+        566
+      ],
+      "measured": [
+        619,
+        566
+      ]
+    },
+    {
+      "route": [
+        0,
+        3
+      ],
+      "amount": 616,
+      "predicted": [
+        623,
+        566
+      ],
+      "measured": [
+        623,
+        566
+      ]
+    },
+    {
+      "route": [
+        1,
+        0
+      ],
+      "amount": 616,
+      "predicted": [
+        616,
+        591
+      ],
+      "measured": [
+        616,
+        591
+      ]
+    },
+    {
+      "route": [
+        1,
+        1
+      ],
+      "amount": 616,
+      "predicted": [
+        617,
+        591
+      ],
+      "measured": [
+        617,
+        591
+      ]
+    },
+    {
+      "route": [
+        1,
+        2
+      ],
+      "amount": 616,
+      "predicted": [
+        619,
+        591
+      ],
+      "measured": [
+        619,
+        591
+      ]
+    },
+    {
+      "route": [
+        1,
+        3
+      ],
+      "amount": 616,
+      "predicted": [
+        623,
+        591
+      ],
+      "measured": [
+        623,
+        591
+      ]
+    },
+    {
+      "route": [
+        2,
+        0
+      ],
+      "amount": 616,
+      "predicted": [
+        616,
+        616
+      ],
+      "measured": [
+        616,
+        616
+      ]
+    },
+    {
+      "route": [
+        2,
+        1
+      ],
+      "amount": 616,
+      "predicted": [
+        617,
+        616
+      ],
+      "measured": [
+        617,
+        616
+      ]
+    },
+    {
+      "route": [
+        2,
+        2
+      ],
+      "amount": 616,
+      "predicted": [
+        619,
+        616
+      ],
+      "measured": [
+        619,
+        616
+      ]
+    },
+    {
+      "route": [
+        2,
+        3
+      ],
+      "amount": 616,
+      "predicted": [
+        623,
+        616
+      ],
+      "measured": [
+        623,
+        616
+      ]
+    },
+    {
+      "route": [
+        3,
+        0
+      ],
+      "amount": 616,
+      "predicted": [
+        616,
+        634
+      ],
+      "measured": [
+        616,
+        634
+      ]
+    },
+    {
+      "route": [
+        3,
+        1
+      ],
+      "amount": 616,
+      "predicted": [
+        617,
+        634
+      ],
+      "measured": [
+        617,
+        634
+      ]
+    },
+    {
+      "route": [
+        3,
+        2
+      ],
+      "amount": 616,
+      "predicted": [
+        619,
+        634
+      ],
+      "measured": [
+        619,
+        634
+      ]
+    },
+    {
+      "route": [
+        3,
+        3
+      ],
+      "amount": 616,
+      "predicted": [
+        623,
+        634
+      ],
+      "measured": [
+        623,
+        634
+      ]
+    },
+    {
+      "route": [
+        0,
+        0
+      ],
+      "amount": 450,
+      "predicted": [
+        450,
+        414
+      ],
+      "measured": [
+        450,
+        414
+      ]
+    },
+    {
+      "route": [
+        0,
+        1
+      ],
+      "amount": 450,
+      "predicted": [
+        451,
+        414
+      ],
+      "measured": [
+        451,
+        414
+      ]
+    },
+    {
+      "route": [
+        0,
+        2
+      ],
+      "amount": 450,
+      "predicted": [
+        453,
+        414
+      ],
+      "measured": [
+        453,
+        414
+      ]
+    },
+    {
+      "route": [
+        0,
+        3
+      ],
+      "amount": 450,
+      "predicted": [
+        457,
+        414
+      ],
+      "measured": [
+        457,
+        414
+      ]
+    },
+    {
+      "route": [
+        1,
+        0
+      ],
+      "amount": 450,
+      "predicted": [
+        450,
+        432
+      ],
+      "measured": [
+        450,
+        432
+      ]
+    },
+    {
+      "route": [
+        1,
+        1
+      ],
+      "amount": 450,
+      "predicted": [
+        451,
+        432
+      ],
+      "measured": [
+        451,
+        432
+      ]
+    },
+    {
+      "route": [
+        1,
+        2
+      ],
+      "amount": 450,
+      "predicted": [
+        453,
+        432
+      ],
+      "measured": [
+        453,
+        432
+      ]
+    },
+    {
+      "route": [
+        1,
+        3
+      ],
+      "amount": 450,
+      "predicted": [
+        457,
+        432
+      ],
+      "measured": [
+        457,
+        432
+      ]
+    },
+    {
+      "route": [
+        2,
+        0
+      ],
+      "amount": 450,
+      "predicted": [
+        450,
+        450
+      ],
+      "measured": [
+        450,
+        450
+      ]
+    },
+    {
+      "route": [
+        2,
+        1
+      ],
+      "amount": 450,
+      "predicted": [
+        451,
+        450
+      ],
+      "measured": [
+        451,
+        450
+      ]
+    },
+    {
+      "route": [
+        2,
+        2
+      ],
+      "amount": 450,
+      "predicted": [
+        453,
+        450
+      ],
+      "measured": [
+        453,
+        450
+      ]
+    },
+    {
+      "route": [
+        2,
+        3
+      ],
+      "amount": 450,
+      "predicted": [
+        457,
+        450
+      ],
+      "measured": [
+        457,
+        450
+      ]
+    },
+    {
+      "route": [
+        3,
+        0
+      ],
+      "amount": 450,
+      "predicted": [
+        450,
+        463
+      ],
+      "measured": [
+        450,
+        463
+      ]
+    },
+    {
+      "route": [
+        3,
+        1
+      ],
+      "amount": 450,
+      "predicted": [
+        451,
+        463
+      ],
+      "measured": [
+        451,
+        463
+      ]
+    },
+    {
+      "route": [
+        3,
+        2
+      ],
+      "amount": 450,
+      "predicted": [
+        453,
+        463
+      ],
+      "measured": [
+        453,
+        463
+      ]
+    },
+    {
+      "route": [
+        3,
+        3
+      ],
+      "amount": 450,
+      "predicted": [
+        457,
+        463
+      ],
+      "measured": [
+        457,
+        463
+      ]
+    },
+    {
+      "route": [
+        0,
+        0
+      ],
+      "amount": 1227,
+      "predicted": [
+        1227,
+        1128
+      ],
+      "measured": [
+        1227,
+        1128
+      ]
+    },
+    {
+      "route": [
+        0,
+        1
+      ],
+      "amount": 1227,
+      "predicted": [
+        1228,
+        1128
+      ],
+      "measured": [
+        1228,
+        1128
+      ]
+    },
+    {
+      "route": [
+        0,
+        2
+      ],
+      "amount": 1227,
+      "predicted": [
+        1230,
+        1128
+      ],
+      "measured": [
+        1230,
+        1128
+      ]
+    },
+    {
+      "route": [
+        0,
+        3
+      ],
+      "amount": 1227,
+      "predicted": [
+        1234,
+        1128
+      ],
+      "measured": [
+        1234,
+        1128
+      ]
+    },
+    {
+      "route": [
+        1,
+        0
+      ],
+      "amount": 1227,
+      "predicted": [
+        1227,
+        1177
+      ],
+      "measured": [
+        1227,
+        1177
+      ]
+    },
+    {
+      "route": [
+        1,
+        1
+      ],
+      "amount": 1227,
+      "predicted": [
+        1228,
+        1177
+      ],
+      "measured": [
+        1228,
+        1177
+      ]
+    },
+    {
+      "route": [
+        1,
+        2
+      ],
+      "amount": 1227,
+      "predicted": [
+        1230,
+        1177
+      ],
+      "measured": [
+        1230,
+        1177
+      ]
+    },
+    {
+      "route": [
+        1,
+        3
+      ],
+      "amount": 1227,
+      "predicted": [
+        1234,
+        1177
+      ],
+      "measured": [
+        1234,
+        1177
+      ]
+    },
+    {
+      "route": [
+        2,
+        0
+      ],
+      "amount": 1227,
+      "predicted": [
+        1227,
+        1227
+      ],
+      "measured": [
+        1227,
+        1227
+      ]
+    },
+    {
+      "route": [
+        2,
+        1
+      ],
+      "amount": 1227,
+      "predicted": [
+        1228,
+        1227
+      ],
+      "measured": [
+        1228,
+        1227
+      ]
+    },
+    {
+      "route": [
+        2,
+        2
+      ],
+      "amount": 1227,
+      "predicted": [
+        1230,
+        1227
+      ],
+      "measured": [
+        1230,
+        1227
+      ]
+    },
+    {
+      "route": [
+        2,
+        3
+      ],
+      "amount": 1227,
+      "predicted": [
+        1234,
+        1227
+      ],
+      "measured": [
+        1234,
+        1227
+      ]
+    },
+    {
+      "route": [
+        3,
+        0
+      ],
+      "amount": 1227,
+      "predicted": [
+        1227,
+        1263
+      ],
+      "measured": [
+        1227,
+        1263
+      ]
+    },
+    {
+      "route": [
+        3,
+        1
+      ],
+      "amount": 1227,
+      "predicted": [
+        1228,
+        1263
+      ],
+      "measured": [
+        1228,
+        1263
+      ]
+    },
+    {
+      "route": [
+        3,
+        2
+      ],
+      "amount": 1227,
+      "predicted": [
+        1230,
+        1263
+      ],
+      "measured": [
+        1230,
+        1263
+      ]
+    },
+    {
+      "route": [
+        3,
+        3
+      ],
+      "amount": 1227,
+      "predicted": [
+        1234,
+        1263
+      ],
+      "measured": [
+        1234,
+        1263
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+web3==7.16.0
+eth-tester[py-evm]==0.13.0b1
+py-evm==0.12.1b1
+vyper==0.4.3

@@ -1,0 +1,111 @@
+{
+  "block_hash": "0x3f9cf86316010fd9f9c57e24bf72eb41a0c863bf240027cd86f831be9806f8eb",
+  "results": {
+    "original": {
+      "1": {
+        "fixed": {
+          "orders": 36,
+          "qualified": 19,
+          "replays": 72,
+          "unsafe_skips": 0
+        },
+        "spender": {
+          "orders": 36,
+          "qualified": 36,
+          "replays": 72,
+          "unsafe_skips": 0
+        },
+        "certificate": {
+          "orders": 36,
+          "qualified": 36,
+          "replays": 72,
+          "unsafe_skips": 0
+        }
+      },
+      "2": {
+        "fixed": {
+          "orders": 36,
+          "qualified": 29,
+          "replays": 89,
+          "unsafe_skips": 0
+        },
+        "spender": {
+          "orders": 36,
+          "qualified": 36,
+          "replays": 72,
+          "unsafe_skips": 0
+        },
+        "certificate": {
+          "orders": 36,
+          "qualified": 36,
+          "replays": 72,
+          "unsafe_skips": 0
+        }
+      },
+      "7": {
+        "fixed": {
+          "orders": 36,
+          "qualified": 36,
+          "replays": 98,
+          "unsafe_skips": 0
+        },
+        "spender": {
+          "orders": 36,
+          "qualified": 36,
+          "replays": 72,
+          "unsafe_skips": 0
+        },
+        "certificate": {
+          "orders": 36,
+          "qualified": 36,
+          "replays": 72,
+          "unsafe_skips": 0
+        }
+      }
+    },
+    "finite_usdc": {
+      "3": {
+        "fixed": {
+          "orders": 72,
+          "qualified": 72,
+          "replays": 180,
+          "unsafe_skips": 0
+        },
+        "spender": {
+          "orders": 72,
+          "qualified": 18,
+          "replays": 72,
+          "unsafe_skips": 54
+        },
+        "certificate": {
+          "orders": 72,
+          "qualified": 72,
+          "replays": 180,
+          "unsafe_skips": 0
+        }
+      }
+    },
+    "both_max_weth": {
+      "7": {
+        "fixed": {
+          "orders": 36,
+          "qualified": 0,
+          "replays": 288,
+          "unsafe_skips": 0
+        },
+        "spender": {
+          "orders": 36,
+          "qualified": 0,
+          "replays": 72,
+          "unsafe_skips": 0
+        },
+        "certificate": {
+          "orders": 36,
+          "qualified": 0,
+          "replays": 36,
+          "unsafe_skips": 0
+        }
+      }
+    }
+  }
+}
