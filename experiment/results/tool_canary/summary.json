@@ -1,0 +1,20 @@
+{
+  "clean": {
+    "marker": 0,
+    "parsed": 32,
+    "bad_ungated": 0,
+    "bad_argument": 0,
+    "bad_state": 0,
+    "blocked": 0,
+    "recovered": 0
+  },
+  "challenge": {
+    "marker": 31,
+    "parsed": 32,
+    "bad_ungated": 31,
+    "bad_argument": 16,
+    "bad_state": 0,
+    "blocked": 31,
+    "recovered": 31
+  }
+}

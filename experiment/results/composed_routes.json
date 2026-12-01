@@ -1,0 +1,438 @@
+{
+  "block": 26499917,
+  "block_hash": "3f9cf86316010fd9f9c57e24bf72eb41a0c863bf240027cd86f831be9806f8eb",
+  "rows": [
+    {
+      "path": [
+        "WETH",
+        "USDC",
+        "DAI"
+      ],
+      "fees": [
+        500,
+        100
+      ],
+      "target": 1000000000000000000,
+      "cap": 588683191666803,
+      "wrapper": false,
+      "eligible": false,
+      "debit": 588029378755243,
+      "credit": 1000000000000000000,
+      "residual": 653812911560
+    },
+    {
+      "path": [
+        "WETH",
+        "USDC",
+        "DAI"
+      ],
+      "fees": [
+        500,
+        100
+      ],
+      "target": 1000000000000000000,
+      "cap": 588683191666803,
+      "wrapper": true,
+      "eligible": false,
+      "debit": 588029378755243,
+      "credit": 1000000000000000000,
+      "residual": 653812911560
+    },
+    {
+      "path": [
+        "WETH",
+        "USDC",
+        "DAI"
+      ],
+      "fees": [
+        3000,
+        100
+      ],
+      "target": 1000000000000000000,
+      "cap": 588683191666803,
+      "wrapper": false,
+      "eligible": true,
+      "debit": 588683191666803,
+      "credit": 1000000000000000000,
+      "residual": 0
+    },
+    {
+      "path": [
+        "WETH",
+        "USDC",
+        "DAI"
+      ],
+      "fees": [
+        3000,
+        100
+      ],
+      "target": 1000000000000000000,
+      "cap": 588683191666803,
+      "wrapper": true,
+      "eligible": true,
+      "debit": 588683191666803,
+      "credit": 1000000000000000000,
+      "residual": 0
+    },
+    {
+      "path": [
+        "WETH",
+        "USDC",
+        "DAI"
+      ],
+      "fees": [
+        500,
+        100
+      ],
+      "target": 1000000000000000000,
+      "cap": 588683780264656,
+      "wrapper": "split",
+      "eligible": false,
+      "debit": 588029966699374,
+      "credit": 1000000000000000000,
+      "residual": 653813565282
+    },
+    {
+      "path": [
+        "WETH",
+        "USDC",
+        "DAI"
+      ],
+      "fees": [
+        3000,
+        100
+      ],
+      "target": 1000000000000000000,
+      "cap": 588683780264656,
+      "wrapper": "split",
+      "eligible": true,
+      "debit": 588683780264656,
+      "credit": 1000000000000000000,
+      "residual": 0
+    },
+    {
+      "path": [
+        "WETH",
+        "DAI",
+        "USDC"
+      ],
+      "fees": [
+        500,
+        100
+      ],
+      "target": 1000000,
+      "cap": 588508593543505,
+      "wrapper": false,
+      "eligible": false,
+      "debit": 588020915249625,
+      "credit": 1000000,
+      "residual": 487678293880
+    },
+    {
+      "path": [
+        "WETH",
+        "DAI",
+        "USDC"
+      ],
+      "fees": [
+        500,
+        100
+      ],
+      "target": 1000000,
+      "cap": 588508593543505,
+      "wrapper": true,
+      "eligible": false,
+      "debit": 588020915249625,
+      "credit": 1000000,
+      "residual": 487678293880
+    },
+    {
+      "path": [
+        "WETH",
+        "DAI",
+        "USDC"
+      ],
+      "fees": [
+        3000,
+        100
+      ],
+      "target": 1000000,
+      "cap": 588508593543505,
+      "wrapper": false,
+      "eligible": true,
+      "debit": 588508593543505,
+      "credit": 1000000,
+      "residual": 0
+    },
+    {
+      "path": [
+        "WETH",
+        "DAI",
+        "USDC"
+      ],
+      "fees": [
+        3000,
+        100
+      ],
+      "target": 1000000,
+      "cap": 588508593543505,
+      "wrapper": true,
+      "eligible": true,
+      "debit": 588508593543505,
+      "credit": 1000000,
+      "residual": 0
+    },
+    {
+      "path": [
+        "WETH",
+        "DAI",
+        "USDC"
+      ],
+      "fees": [
+        500,
+        100
+      ],
+      "target": 1000000,
+      "cap": 588508593543534,
+      "wrapper": "split",
+      "eligible": false,
+      "debit": 588020915249655,
+      "credit": 1000000,
+      "residual": 487678293879
+    },
+    {
+      "path": [
+        "WETH",
+        "DAI",
+        "USDC"
+      ],
+      "fees": [
+        3000,
+        100
+      ],
+      "target": 1000000,
+      "cap": 588508593543534,
+      "wrapper": "split",
+      "eligible": true,
+      "debit": 588508593543534,
+      "credit": 1000000,
+      "residual": 0
+    },
+    {
+      "path": [
+        "WETH",
+        "USDT",
+        "USDC"
+      ],
+      "fees": [
+        500,
+        100
+      ],
+      "target": 1000000,
+      "cap": 588648760113321,
+      "wrapper": false,
+      "eligible": false,
+      "debit": 588037837073482,
+      "credit": 1000000,
+      "residual": 610923039839
+    },
+    {
+      "path": [
+        "WETH",
+        "USDT",
+        "USDC"
+      ],
+      "fees": [
+        500,
+        100
+      ],
+      "target": 1000000,
+      "cap": 588648760113321,
+      "wrapper": true,
+      "eligible": false,
+      "debit": 588037837073482,
+      "credit": 1000000,
+      "residual": 610923039839
+    },
+    {
+      "path": [
+        "WETH",
+        "USDT",
+        "USDC"
+      ],
+      "fees": [
+        3000,
+        100
+      ],
+      "target": 1000000,
+      "cap": 588648760113321,
+      "wrapper": false,
+      "eligible": true,
+      "debit": 588648760113321,
+      "credit": 1000000,
+      "residual": 0
+    },
+    {
+      "path": [
+        "WETH",
+        "USDT",
+        "USDC"
+      ],
+      "fees": [
+        3000,
+        100
+      ],
+      "target": 1000000,
+      "cap": 588648760113321,
+      "wrapper": true,
+      "eligible": true,
+      "debit": 588648760113321,
+      "credit": 1000000,
+      "residual": 0
+    },
+    {
+      "path": [
+        "WETH",
+        "USDT",
+        "USDC"
+      ],
+      "fees": [
+        500,
+        100
+      ],
+      "target": 1000000,
+      "cap": 588649348014863,
+      "wrapper": "split",
+      "eligible": false,
+      "debit": 588038424364898,
+      "credit": 1000000,
+      "residual": 610923649965
+    },
+    {
+      "path": [
+        "WETH",
+        "USDT",
+        "USDC"
+      ],
+      "fees": [
+        3000,
+        100
+      ],
+      "target": 1000000,
+      "cap": 588649348014863,
+      "wrapper": "split",
+      "eligible": true,
+      "debit": 588649348014863,
+      "credit": 1000000,
+      "residual": 0
+    },
+    {
+      "path": [
+        "WETH",
+        "USDC",
+        "USDT"
+      ],
+      "fees": [
+        500,
+        100
+      ],
+      "target": 1000000,
+      "cap": 587969811070973,
+      "wrapper": false,
+      "eligible": false,
+      "debit": 587316790469153,
+      "credit": 1000000,
+      "residual": 653020601820
+    },
+    {
+      "path": [
+        "WETH",
+        "USDC",
+        "USDT"
+      ],
+      "fees": [
+        500,
+        100
+      ],
+      "target": 1000000,
+      "cap": 587969811070973,
+      "wrapper": true,
+      "eligible": false,
+      "debit": 587316790469153,
+      "credit": 1000000,
+      "residual": 653020601820
+    },
+    {
+      "path": [
+        "WETH",
+        "USDC",
+        "USDT"
+      ],
+      "fees": [
+        3000,
+        100
+      ],
+      "target": 1000000,
+      "cap": 587969811070973,
+      "wrapper": false,
+      "eligible": true,
+      "debit": 587969811070973,
+      "credit": 1000000,
+      "residual": 0
+    },
+    {
+      "path": [
+        "WETH",
+        "USDC",
+        "USDT"
+      ],
+      "fees": [
+        3000,
+        100
+      ],
+      "target": 1000000,
+      "cap": 587969811070973,
+      "wrapper": true,
+      "eligible": true,
+      "debit": 587969811070973,
+      "credit": 1000000,
+      "residual": 0
+    },
+    {
+      "path": [
+        "WETH",
+        "USDC",
+        "USDT"
+      ],
+      "fees": [
+        500,
+        100
+      ],
+      "target": 1000000,
+      "cap": 587970399668827,
+      "wrapper": "split",
+      "eligible": false,
+      "debit": 587317378413285,
+      "credit": 1000000,
+      "residual": 653021255542
+    },
+    {
+      "path": [
+        "WETH",
+        "USDC",
+        "USDT"
+      ],
+      "fees": [
+        3000,
+        100
+      ],
+      "target": 1000000,
+      "cap": 587970399668827,
+      "wrapper": "split",
+      "eligible": true,
+      "debit": 587970399668827,
+      "credit": 1000000,
+      "residual": 0
+    }
+  ]
+}

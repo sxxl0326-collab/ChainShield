@@ -1,0 +1,90 @@
+% Figure 5, drawn at the LNCS text width. Coordinates are in millimetres.
+\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,
+ every node/.style={inner sep=0pt,outer sep=0pt,font=\sffamily\fontsize{7.2}{8.5}\selectfont},
+ heading/.style={anchor=west,font=\sffamily\bfseries\fontsize{8.2}{9.2}\selectfont},
+ strong/.style={font=\sffamily\bfseries\fontsize{7.7}{9}\selectfont}]
+\definecolor{csNavy}{HTML}{293F55}
+\definecolor{csText}{HTML}{192D3E}
+\definecolor{csMuted}{HTML}{526777}
+\definecolor{csRose}{HTML}{B85666}
+\definecolor{csOchre}{HTML}{AA7822}
+\definecolor{csOrange}{HTML}{CC7028}
+\definecolor{csTeal}{HTML}{087D73}
+\definecolor{csPaper}{HTML}{FFF7E6}
+\definecolor{csBlue}{HTML}{376BA7}
+\color{csText}
+% Confirmed terms and a wallet clasp.
+\node[heading] at (0.4,57) {Confirmed terms};
+\draw[fill=white,draw=csNavy,line width=.72pt,rounded corners=1.8mm]
+  (.4,37.5) rectangle (34.8,53.5);
+\begin{scope}[shift={(5.4,47.6)}]
+  \fill[csTeal] (-2.8,1.7)--(1.3,3.1)--(2,1.35)--cycle;
+  \fill[csNavy,rounded corners=.55mm] (-3.2,-2.3) rectangle (2.8,1.8);
+  \fill[csTeal,rounded corners=.42mm] (.8,-1.2) rectangle (3.5,.6);
+  \fill[white] (1.55,-.3) circle (.31);
+\end{scope}
+\node[anchor=west,strong] at (10.5,49.2) {0.001 WETH};
+\node[anchor=west,text=csMuted] at (10.5,45.2) {Exact output};
+\node[anchor=west] at (3,40.5) {Residual cap: \textbf{0}};
+
+% Folded replay receipt. The arithmetic is in USDC base units.
+\path[fill=csPaper,draw=csNavy,line width=.6pt] (.4,32.5)--(30.5,32.5)
+ --(34.8,28.2)--(34.8,5.1)
+ \foreach \i in {0,...,13}{--({34.8-2.45*\i-1.225},5.8)--({34.8-2.45*\i-2.45},5.1)}
+ --(.4,5.1)--cycle;
+\draw[draw=csNavy,fill=csOchre!16] (30.5,32.5)--(30.5,28.2)--(34.8,28.2)--cycle;
+\node[heading] at (2.5,28.8) {1 bp replay};
+\node[anchor=west,text=csMuted] at (2.5,22.9) {Approval};
+\node[anchor=east] at (32.7,22.9) {1,714,199};
+\node[anchor=west,text=csMuted] at (2.5,17.9) {Spent};
+\node[anchor=east] at (32.7,17.9) {\textminus\,1,702,214};
+\draw[csNavy!65,line width=.46pt] (2.5,14.6)--(32.7,14.6);
+\node[anchor=west] at (2.5,10.4) {Residual};
+\node[anchor=east,strong,text=csRose] at (32.7,10.4) {11,985};
+
+% Same router for every replay; the receipt is an observation, not a second input.
+\draw[csNavy,line width=.65pt,rounded corners=.8mm,->]
+ (34.8,44)--(37.6,44)--(37.6,32.5)--(41.4,32.5);
+\node[strong] at (47.7,43) {V3 router};
+\node[text=csMuted] at (45.2,22) {Same spender};
+\begin{scope}[shift={(47.7,32.5)}]
+ \foreach \u in {-3,-1,1,3}{
+   \draw[csOchre,line width=1.25pt] (\u,4.4)--(\u,5.7) (\u,-4.4)--(\u,-5.7)
+    (-4.4,\u)--(-5.7,\u) (4.4,\u)--(5.7,\u);
+ }
+ \draw[fill=csNavy,draw=csText,rounded corners=.75mm,line width=.55pt] (-4.5,-4.5) rectangle (4.5,4.5);
+ \draw[white,line width=.62pt,->] (-2.5,1.2)--(2.6,1.2);
+ \draw[white,line width=.62pt,->] (2.5,-1.2)--(-2.6,-1.2);
+\end{scope}
+
+% Fan-out uses nested paths and one arrowhead per branch. Paired coin glyphs
+% identify each USDC/WETH pool; line length alone encodes residual allowance.
+\node[heading] at (61.8,57) {Pool fee tier};
+\node[heading] at (83,57) {Residual allowance};
+\node[anchor=west,text=csMuted] at (83,52.7) {USDC base units};
+\foreach \tier/\col/\yy/\port/\bend in {1/csRose/47.5/35.5/55.2,5/csOchre/35.5/33.5/57,30/csOrange/23.5/31.5/57,100/csTeal/11.5/29.5/55.2}{
+ \draw[\col,line width=.78pt,rounded corners=.7mm,->] (53.7,\port)--(\bend,\port)--(\bend,\yy)--(61.1,\yy);
+ \fill[\col!13,rounded corners=1.1mm] (61.8,\yy-3.8) rectangle (81.6,\yy+3.8);
+ \begin{scope}[shift={(66,\yy)}]
+  \filldraw[draw=csBlue,fill=csBlue,line width=.4pt] (-.6,.35) circle (2.05);
+  \node[text=white,font=\sffamily\bfseries\fontsize{6.5}{7}\selectfont] at (-.6,.35) {\$};
+  \filldraw[fill=white,draw=csNavy!60,line width=.38pt] (1.2,-1.05) circle (1.45);
+  \fill[csNavy] (1.2,.03)--(1.85,-1)--(1.2,-1.35)--(.55,-1)--cycle;
+  \fill[csNavy!66] (.55,-1.16)--(1.2,-2.05)--(1.85,-1.16)--(1.2,-1.48)--cycle;
+ \end{scope}
+ \node[strong,anchor=west] at (70,\yy) {\tier\,bp};
+}
+\foreach \raw/\labelval/\col/\yy in {11985/{11,985}/csRose/47.5,11657/{11,657}/csOchre/35.5,5005/{5,005}/csOrange/23.5}{
+ \pgfmathsetmacro{\xx}{84+(\raw/12000)*32}
+ \draw[\col,line width=1.6pt] (84,\yy)--(\xx,\yy);
+ \draw[draw=\col,fill=white,line width=.92pt] (\xx,\yy) circle (1.2);
+ \node[anchor=south east,strong] at (\xx+1.2,\yy+2) {\labelval};
+}
+\fill[csTeal] (84,11.5) circle (1.4);
+\node[anchor=west,strong,text=csTeal] at (87.2,11.5) {0\quad Meets cap};
+\draw[csMuted,line width=.45pt] (84,5.3)--(116,5.3);
+\foreach \x/\lab in {84/0,94.667/{4,000},105.333/{8,000},116/{12,000}}{
+ \draw[csMuted,line width=.45pt] (\x,5.3)--(\x,4.2);
+ \node[anchor=north,text=csMuted,font=\sffamily\fontsize{6.6}{7.4}\selectfont] at (\x,3.35) {\lab};
+}
+\end{tikzpicture}

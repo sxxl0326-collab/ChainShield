@@ -1,0 +1,213 @@
+[
+  {
+    "scope": "ERC-20 projection and core checks",
+    "loc": 46,
+    "views": [
+      "balanceOf",
+      "allowance"
+    ],
+    "spans": [
+      {
+        "module": "chainshield_core",
+        "function": "argument_gate",
+        "lines": [
+          149,
+          156
+        ],
+        "count": 8
+      },
+      {
+        "module": "chainshield_core",
+        "function": "verify",
+        "lines": [
+          159,
+          185
+        ],
+        "count": 27
+      },
+      {
+        "module": "chainshield_core",
+        "function": "_read",
+        "lines": [
+          85,
+          95
+        ],
+        "count": 11
+      }
+    ]
+  },
+  {
+    "scope": "V2 reference and binding",
+    "loc": 33,
+    "views": [
+      "balanceOf",
+      "allowance",
+      "getPair",
+      "getReserves",
+      "token0"
+    ],
+    "spans": [
+      {
+        "module": "run_protocol_fork",
+        "function": "output_reference",
+        "lines": [
+          42,
+          46
+        ],
+        "count": 5
+      },
+      {
+        "module": "run_protocol_fork",
+        "function": "input_reference",
+        "lines": [
+          49,
+          52
+        ],
+        "count": 4
+      },
+      {
+        "module": "run_protocol_fork",
+        "function": "state",
+        "lines": [
+          96,
+          102
+        ],
+        "count": 7
+      },
+      {
+        "module": "run_protocol_fork",
+        "function": "reserves",
+        "lines": [
+          104,
+          112
+        ],
+        "count": 9
+      },
+      {
+        "module": "check_floor_binding",
+        "function": "bind_floor",
+        "lines": [
+          19,
+          26
+        ],
+        "count": 8
+      }
+    ]
+  },
+  {
+    "scope": "V3 registry and projection",
+    "loc": 83,
+    "views": [
+      "balanceOf",
+      "allowance",
+      "factory",
+      "getPool",
+      "token0",
+      "token1",
+      "fee",
+      "liquidity"
+    ],
+    "spans": [
+      {
+        "module": "run_v3_pruning",
+        "function": "exact_input_abi",
+        "lines": [
+          28,
+          36
+        ],
+        "count": 9
+      },
+      {
+        "module": "run_v3_pruning",
+        "function": "check_deployments",
+        "lines": [
+          39,
+          64
+        ],
+        "count": 26
+      },
+      {
+        "module": "check_spender_grouping",
+        "function": "swap",
+        "lines": [
+          32,
+          40
+        ],
+        "count": 9
+      },
+      {
+        "module": "check_spender_grouping",
+        "function": "projection",
+        "lines": [
+          47,
+          49
+        ],
+        "count": 3
+      },
+      {
+        "module": "check_spender_grouping",
+        "function": "observation",
+        "lines": [
+          52,
+          56
+        ],
+        "count": 5
+      },
+      {
+        "module": "check_spender_grouping",
+        "function": "maximum_key",
+        "lines": [
+          59,
+          69
+        ],
+        "count": 9
+      },
+      {
+        "module": "check_composed_routes",
+        "function": "decode_exact_output_path",
+        "lines": [
+          14,
+          21
+        ],
+        "count": 8
+      },
+      {
+        "module": "check_composed_routes",
+        "function": "payload",
+        "lines": [
+          23,
+          37
+        ],
+        "count": 14
+      }
+    ]
+  },
+  {
+    "scope": "stETH retrospective observation",
+    "loc": 31,
+    "views": [
+      "balanceOf",
+      "sharesOf"
+    ],
+    "spans": [
+      {
+        "module": "check_steth_transfers",
+        "function": "read_holders",
+        "lines": [
+          16,
+          23
+        ],
+        "count": 8
+      },
+      {
+        "module": "check_steth_transfers",
+        "function": "observe",
+        "lines": [
+          26,
+          48
+        ],
+        "count": 23
+      }
+    ]
+  }
+]

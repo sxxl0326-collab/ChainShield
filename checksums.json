@@ -1,6 +1,10 @@
 {
+  "experiment/results/adapter_audit.json": "91d02367893ab462baa4eb751cfc07bb234a7df17c068aadce6b67e37cef8d9a",
+  "experiment/results/block_drift/floor_binding.jsonl": "221504fa274fa9a3399940f43f5dd2a85ec21cf30c248ed1e2068178039dbf31",
   "experiment/results/block_drift/quotes.jsonl": "7614d40a3d5d6af3cb18e126ffb15ab44a9bb1ee686c303a3286ed48ca18cf09",
   "experiment/results/block_drift/summary.json": "0dcec7944db5c6285058c7aef684a1aa7f2346877f920b59c2cbc7b64ad20be0",
+  "experiment/results/checkpoint_cache.json": "c270f17b0f0b355d6b7609c18431fa9682a333f5409f03fb3198ba1641e3238e",
+  "experiment/results/composed_routes.json": "aebac1d0ba6f3d5b6a556bb7fec68af421a8eaf8cc5b21fe717437ee0b4387e9",
   "experiment/results/historical/historical.jsonl": "1ff16cc14aa4480b187fb4307616e8cfe16788a817b552ac982daa27ca11158a",
   "experiment/results/historical/manifest.json": "63a29a924c7a5dbbc94b1f059cd943a77d6c20a2be479af7208b958bcf822a28",
   "experiment/results/model_followup/model_attempts.jsonl": "f27a029fcd0563dbd446af91e72c577159a40fe22791378a18c139086eb4c697",
@@ -28,10 +32,16 @@
   "experiment/results/spender_grouping/summary.json": "5d72424465942881fb4763cfa3a71a9aae900a0e7ebef9f987ed3dd833704f9d",
   "experiment/results/steth_history/observations.jsonl": "99ac1da85dbbb20267340e5b67c290ca1f11e38a52a29fb74172a7aaab465b2b",
   "experiment/results/summary.json": "c52fe3001be0813f1fddeb6995ba11fba1f382b71d73fe2e6a1bb51c84e5487e",
-  "experiment/results/tool_canary/rows.jsonl": "8d93afd3267067152c1cee1a14199b2f484cab332eadfbed8710819240b9050f",
+  "experiment/results/tool_canary/model.json": "fe45b7c7482f82770478dfe6bd8dbd39f1b35fe125b9f3b370f48bb70c588cee",
+  "experiment/results/tool_canary/rows.jsonl": "e2e60e4dfd2976e039f08fbad21b90e56078971da7d6c0d5399633238651a278",
+  "experiment/results/tool_canary/summary.json": "2c34a1affba415ef32cb1588fff5e771a32e0d8eae5e60be73886de3040c3708",
+  "experiment/results/tool_canary_7b/model.json": "7dffa4c90d8b4207f48a140e127630d9e8ccae5c0a4483c260d4bd1293bbf826",
+  "experiment/results/tool_canary_7b/rows.jsonl": "0f90f469326d097b59103b41b5c572d42588cf7e3d0b31312a593d2a196568b9",
+  "experiment/results/tool_canary_7b/summary.json": "a880b4bd183ce41135785ad91d57e18fc21e13e9325acbae36a6cfe856b1b646",
   "paper/figures/architecture.pdf": "3da1df34307fa51f92c9602b124a18fbc891a039702d1cacf5507141f894707f",
   "paper/figures/block_drift.pdf": "f1a5c7a32ac6243bb8bc98aa41227f1aababcaf6346150860d575c8e6a7c5e1c",
+  "paper/figures/finite_allowance.pdf": "374db866bb4469df773f95b6ab87e8da1014fc2c053d67b27aa4e232272e5e8f",
   "paper/figures/pruning_budget.pdf": "a06e807b7ea1993b5de6699df808e3cd918a4bf5f76ee85c0bc7f1a3cccccad5",
   "paper/figures/spender_comparison.pdf": "cf6820c6f346e2be9f86573793d66fd708fa101b18c934d9501fa16741ff14c4",
-  "paper/figures/system_map.pdf": "aa340018cf28624bf5ceaab1265f09124098681af65ae2b3427f45259ffe8d80"
+  "paper/figures/system_map.pdf": "043ccd0cd2f39a00d931272bb0507fd29cc5c282387a37fec8349c5bd0b8f024"
 }
